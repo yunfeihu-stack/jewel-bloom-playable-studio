@@ -1,0 +1,48 @@
+
+finger_Barehands.png
+size: 1974, 506
+format: RGBA8888
+filter: Linear, Linear
+repeat: none
+1
+  rotate: true
+  xy: 516, 2
+  size: 502, 511
+  orig: 502, 512
+  offset: 0, 0
+  index: -1
+2
+  rotate: true
+  xy: 2, 2
+  size: 502, 512
+  orig: 502, 512
+  offset: 0, 0
+  index: -1
+sp_1
+  rotate: false
+  xy: 1029, 84
+  size: 420, 420
+  orig: 420, 420
+  offset: 0, 0
+  index: -1
+sp_2
+  rotate: false
+  xy: 1451, 84
+  size: 420, 420
+  orig: 420, 420
+  offset: 0, 0
+  index: -1
+sp_3
+  rotate: true
+  xy: 1029, 21
+  size: 61, 603
+  orig: 61, 603
+  offset: 0, 0
+  index: -1
+sp_4
+  rotate: false
+  xy: 1873, 217
+  size: 99, 287
+  orig: 99, 287
+  offset: 0, 0
+  index: -1
